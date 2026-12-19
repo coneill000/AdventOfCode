@@ -3,7 +3,7 @@ Imports System.IO
 Module Program
     Sub Main()
 
-        Dim instructionFile As String = "C:\Users\monei\source\repos\AoC_2015_Day1\AoC_2015_Day1\input.txt"
+        Dim instructionFile As String = "input.txt"
         Dim instructionText As String = File.ReadAllText(instructionFile)
         Console.WriteLine(instructionText)
 
