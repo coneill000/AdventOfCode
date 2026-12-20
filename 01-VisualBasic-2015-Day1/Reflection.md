@@ -19,3 +19,7 @@ I ended up adding the second part of the puzzle onto the first, but now that I'm
 * Not necessarily an optimization but I had an idea to solve it using reflection somehow? Like ignoring pairs "()" since that means no change in final position. Idk if this makes sense
 
 # Other Solutions
+* Why didn't I think of trying bitwise operations? That would definitely speed things up and makes a lot of sense given the structure of the input
+* Once again, would probably want to refactor and use functions/classes
+* `floor < 0` I don't know if < is more optimal than =, but probably does capture more potential errors
+* Didn't think too much about optimizing the file reading part but that also makes sense
